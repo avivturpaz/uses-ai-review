@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Cancelled — AI Content Reviewer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  {% if plausible_domain %}
+  <script defer data-domain="{{ plausible_domain }}" src="https://plausible.io/js/script.js"></script>
+  {% endif %}
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center justify-center">
+  <div class="text-center max-w-md px-4">
+    <div class="text-6xl mb-6">😕</div>
+    <h1 class="text-3xl font-bold text-gray-900 mb-3">Payment Cancelled</h1>
+    <p class="text-gray-600 mb-8">No worries — you can still use free reviews. Upgrade anytime when you're ready.</p>
+    <a href="/" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-lg transition-colors inline-block">
+      Back to Home
+    </a>
+  </div>
+</body>
+</html>
